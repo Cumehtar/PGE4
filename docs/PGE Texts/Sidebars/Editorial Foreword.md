@@ -1,14 +1,14 @@
-Dear reader, in your hands you hold the result of almost a decade-long work of dozens of people. When our Esteemed Potentate [[Hlaalu Helseth]] came to us, the Geographic Society, to contract the writing of the new Guide, it seemed a daunting proposition. Understaffed and underfunded as we were, without the access to the Archives of [[Cyrodiil City]], we could not replicate the approach of the old Pocket Guides.[^1]
+Dear reader,
+In your hands, you hold the result of an almost decade-long effort by dozens of people. When our esteemed Potentate [[Hlaalu Helseth]] came to us, the Geographical Society, to commission the new Guide, it seemed a daunting proposition. Understaffed and underfunded as we were, and being without access to the Archives of [[Cyrodiil City]], we could not replicate the approach of the old Pocket Guides.[^1]
 
-That is when we fell on the brilliant idea - this Guide was going to be something new. Not an academic exercise by reclusive scholars, it was going to be the authentic voice of the people. Tirelessly, we contacted the travelers - traders, merchants, mercenaries and pilgrims of the Potentate. Using this wealth of information, we cross-checked, and studied, and compiled. And you hold the end result in your hands.
+It was then that we hit upon the brilliant idea that this Guide should be something new, not an academic exercise by a reclusive scholar. It would be the authentic voice of the people. Tirelessly, we contacted travellers – traders, merchants, mercenaries, and pilgrims of the Potentate. We cross-checked, studied, and compiled this wealth of information for you to hold the result in your hands.
 
-This, our dear reader, is the voice of the citizens of the Potentate, just like you, who went before you on the same business you may want to go. It has diverse information, from the intricacies of courtly etiquette in the Blue Palace of the Kingdom of Wrothgar and Karth, to the most famous taverns of the city of [[Tear]].
+This, our dear reader, is the voice of fellow citizens, just like you, who have gone before you on the very business you wish to undertake. Put down on paper, it gives you a wide range of information: everything from the intricacies of courtly etiquette at the Blue Palace of the Kingdom of Wrothgar and Karth to the most famous taverns in the city of [[Tear]].
 
-Added to it are the propositions from our esteemed contributors - the [[East Empire Company]]. If you wish to see the world cheaply and safely, there is no better way than joining their ships or caravans. And if your interests are more business-oriented, they list the most profitable ventures you can invest in.
+Alongside these accounts are proposals from our esteemed contributors at the [[East Empire Company]]. If you wish to see the world cheaply and safely, there is no better way than travelling with their ships or caravans. Or, if your interests are more business-orientated, you will find here the most profitable ventures you can invest in.
 
 Let us explore Tamriel together.
 
-Yours truly,
-The [[Cheydinhal Geographical Society]].
+The [[Cheydinhal Geographical Society]]
 
-[^1]: Those fat sit-at-home slugs of the Geographic Society, they took the money from both the Palace and the EEC. And paid out only meager royalties to the real authors, from what I heard. And they published only what Helseth would like to hear, to boot - none of my letters got into it. But at least it is the real impressions of the people who visited the places in the last decade, and not the translation of the thousand-year-old notes by Remanian missionary who didn't speak the local tongue.
+[^1]: Those fat sit-at-home slugs of the Geographical Society – they took the money from both the Palace and the EEC. And paid out only meagre royalties to the real authors, from what I have heard. And they published only what Helseth wanted to hear, to boot – none of my letters got into it. But at least these are real impressions from people who’ve actually been there this decade, not translations of thousand-year-old notes by a Remanian missionary who didn’t speak the local tongue.

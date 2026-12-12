@@ -1,6 +1,6 @@
-Some cities are like forests: they grow on their own, spreading towards water, rising tall towards the sun. You can see the old growth, ancient and covered in moss, the broad swathes left by fires, the fresh saplings of new housing.
+Some cities are like forests: they grow on their own, spreading towards water, rising tall towards the sun. You can see the old growth, ancient and covered in moss, the broad swathes left by fires, the fresh saplings of growing districts.
 
-Some cities are like ships. Even standing still, they embark on a journey across the world. Their citizen-crew comes and goes, always building, repairing, maintaining, stitching up the sails of the marketplace awnings. And their underside is dark, slimy, encrusted with barnacles and in need of cleaning.
+Some cities are like ships. Even standing still, they embark on a journey across the world. Their citizen-crew comes and goes, always building, repairing, maintaining, stitching up the sails of the marketplace awnings. And their underside is dark, slimy, encrusted with barnacles, and in need of cleaning.
 
 Some cities are planned and built. Even when the last stone is set and the last tile put in place, you still see the ink on the paper, the precise lines plotted with a ruler and compass. If you look up, you may glimpse the eye of an architect looking at their creation.
 
@@ -10,11 +10,11 @@ Such cities are rare gems, and everyone knows their names. White-Gold, the disse
 
 Few of us dared to dream of witnessing an act of urban apotheosis in our lifetimes. And yet, if you go down the Niben River, you will reach it: the recently built Port Katariah. It is not shaped with vulgar symmetry, but neither does it follow the landscape slavishly. Seen from above, the city looks like a giant hook, pulling a piece of land into the Niben River. The handle of the hook is a breakwater, terminating in a giant lighthouse.
 
-The architecture of the entire city is massive and solid, with sloped walls, oblique angles, windowless outer surfaces of grey ash-cement, covered walkways, blunted pyramids of the housing quarters. Dunmer may say it is a memory of Vivec’s ziggurats, but in truth, the inspiration was drawn from the ancient blueprints of Reman’s lunar settlement. Designed to withstand the magicka storms of outer Aetherius, it holds up well against the moods of Topal Bay, whether it be seasonal rains that do not let up for months or giant waves born of clashing currents.
+The architecture of the entire city is massive and solid, with sloped walls, oblique angles, windowless outer surfaces of grey ash-cement, covered walkways, blunted pyramids of housing quarters. The Dunmer may say it is a memory of Vivec’s ziggurats, but in truth, the inspiration was drawn from the ancient blueprints of Reman’s lunar settlement. Designed to withstand the magicka storms of outer Aetherius, it holds up well against the moods of Topal Bay, whether they be seasonal rains that do not let up for months or giant waves born of clashing currents.
 
 The inside of the housing pyramids is the direct opposite of the outside. The brutal angularity is broken down into the man-mer-sized cosiness of a cave. Tilted, twisting corridors, comfortable nooks and crannies, benches of thick softwood. Enchanted lanterns cast the pure, untainted golden light of Magnus-Sun.
 
-This illumination serves not only to please the eye but to enable the city to bring agriculture under its roof. Fruit-bearing plants cover the walls, streams of water running endlessly from top to bottom, filling the corridors with their soft melody. Each pyramid is a self-sufficient creature, taking only water and air to create food for its inhabitants.
+This illumination serves not only to please the eye but to bring agriculture under the city roofs. Fruit-bearing plants cover the walls, streams of water running endlessly from top to bottom, filling the corridors with their soft melody. Each pyramid is a self-sufficient creature, taking only water and air to create food for its inhabitants.
 
 Clever, narrow window-slits of magicka-infused crystal are not visible from the outside but give a perfect view of the waves breaking against the walls of the city even in the worst storm. Together with the damping of sound (for the corridors are both designed and enchanted not to carry even the softest echo), they create an impression as otherworldly as any Daedric realm.
 
