@@ -6,7 +6,7 @@ RALAKAI: My ancestors have lived in her branches for generations. We adapt to th
 
 _Indeed, I noticed many merchants from abroad as I entered the city. A significant number of them seemed to be from [[Ne-Quin’al]], even though the city is currently rooted in Sunnamora._
 
-RALAKAI: Yes, the cat-folk of Ne-Quin’al must trade their goods here and now while they can. Soon, Falinesti will move south for the long Winter Year in Pa’alatiin. The southern cat-folk will become the new governors of the Great Tree. They forbid all commerce from the northern Mane’s land, which they say could be a “corrupting influence.” I stay out of all that political nonsense, though. If you like Khajiiti goods, I have a sphinx-charm here which resembles Agamanus. It is said to ward off the dark spirits, at least until the magicks run out. 
+RALAKAI: Yes, the cat-folk of Ne-Quin’al must trade their goods here and now while they can. Soon, Falinesti will move south for the long Winter Year in [[Pa’alatiin]]. The southern cat-folk will become the new governors of the Great Tree. They forbid all commerce from the northern Mane’s land, which they say could be a “corrupting influence.” I stay out of all that political nonsense, though. If you like Khajiiti goods, I have a sphinx-charm here which resembles Agamanus. It is said to ward off the dark spirits, at least until the magicks run out. 
 
 _Ah, yes. By the way, I’ve noticed there are other merchants in the boughs. Taverns, leatherworkers, outfitters, a bookseller… And even a Bank of Z’en branch._
 
